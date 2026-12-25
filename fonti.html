@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="it" data-v="708dd6a3d8">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fonti e limiti: codici SDO</title>
+<meta name="description" content="Ricerca dei codici ICD-10-IM e CIPI a partire da ICD-9-CM per la SDO, anche per specialità. Strumento non ufficiale.">
+<link rel="stylesheet" href="stile.css?v=708dd6a3d8">
+<link rel="icon" href="icona-192.png?v=708dd6a3d8">
+<link rel="apple-touch-icon" href="icona-192.png?v=708dd6a3d8">
+<link rel="manifest" href="manifest.webmanifest?v=708dd6a3d8">
+</head>
+<body>
+<header><div class="largo"><a class="nome" href="./">Codici SDO</a><nav aria-label="Pagine"><a href="./">Ricerca</a><a href="prontuario.html">Prontuario</a><a href="fonti.html" aria-current=page>Fonti e limiti</a></nav></div></header>
+<main class="largo">
+<h1>Fonti e limiti</h1>
+<div class="testo">
+<h2>Che cos'è</h2>
+<p>Un aiuto per trovare i codici della SDO nel passaggio da ICD-9-CM a ICD-10-IM (diagnosi) e CIPI (procedure), previsto dal decreto ministeriale 23 ottobre 2025 dal 1° gennaio 2027. La ricerca copre l'intera classificazione; dal menu si può limitarla a una specialità. Specialità disponibili per ora: urologia.</p>
+<h2>Limiti</h2>
+<ul>
+<li><b>Non è un servizio ufficiale.</b> Non è prodotto, approvato o verificato dal Ministero della Salute, dalle Regioni o da un'azienda sanitaria. In caso di dubbio valgono i file del Ministero e le indicazioni del proprio ufficio DRG.</li>
+<li><b>Non sceglie il codice.</b> Mostra le corrispondenze delle tabelle; la scelta spetta a chi codifica, in base alla documentazione clinica.</li>
+<li><b>Non calcola il DRG.</b> Riporta solo il codice ICD-9-CM a cui la tabella speciale riconduce quello nuovo per il calcolo del DRG versione 24.</li>
+<li><b>Non contiene regole di codifica.</b> Il Ministero annuncia le Istruzioni nazionali per la codifica SDO nel corso del 2027.</li>
+<li><b>Può diventare vecchio.</b> Le tabelle sono una copia della versione 2025 (Delta 1.0), presa alle date indicate sotto. Prima di usarle controlla sulla <a href="https://www.salute.gov.it/new/it/tema/assistenza-ospedaliera-sdo/documentazione-tecnica/">pagina del Ministero</a> che non ce ne sia una più recente.</li>
+<li><b>Non usare codici delle versioni sperimentali «Gamma».</b> Alcuni sono rimasti uguali ma hanno cambiato significato.</li>
+<li><b>I filtri per specialità sono indicativi.</b> Le classificazioni sono ordinate per apparato, non per reparto: un codice utile può restare fuori. Se non lo trovi, scegli «Tutte le specialità».</li>
+
+</ul>
+<h2>Dati personali</h2>
+<p>Non inserire dati di pazienti. La ricerca avviene sul tuo dispositivo: le parole cercate restano nell'indirizzo della pagina, quindi nella cronologia del browser e nei link che condividi. Il sito ricorda sul dispositivo solo la specialità scelta e una copia delle pagine per l'uso senza rete; non usa cookie né strumenti di statistica; chi lo ospita (GitHub) può registrare gli accessi, compreso l'indirizzo completo.</p>
+<h2>Che cosa è nostro e che cosa no</h2>
+<ul>
+<li><b>Dalle tabelle, senza modifiche:</b> codici, titoli, inclusioni, esclusioni, note e corrispondenze.</li>
+<li><b>Solo cambio di formato:</b> ogni file Excel è riportato riga per riga in un file JSON. Il browser unisce le tabelle al momento della consultazione.</li>
+<li><b>Di chi cura il sito:</b> la divisione per specialità, le scorciatoie come «PCNL» o «TURBT», il raggruppamento del prontuario, la spiegazione della via di accesso (dalla Guida alla CIPI v. 10.0) e i testi di queste pagine.</li>
+</ul>
+<h2>Le tabelle</h2>
+<p>Le tabelle appartengono ai rispettivi titolari e sono distribuite con licenza <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.it">CC BY-NC-ND 4.0</a>: si possono condividere citando la fonte, senza scopo commerciale e senza diffonderne versioni modificate. ICD-10-IM è la modifica italiana dell'ICD-10 dell'Organizzazione mondiale della sanità, edizione 2019.</p>
+</div>
+<div class="fonte"><p><b>Ministero della Salute e Regione Autonoma Friuli-Venezia Giulia, Elenco sistematico ICD-10-IM, versione 2025 (Delta 1.0 - TR). Licenza: CC BY-NC-ND 4.0</b></p>
+<p><a href="originali/ElencoSist_ICD10IM_v2025-Delta1.0-TR.xlsx" download>File originale</a> (1,9 MB), scaricato il 24/12/2026 da <a href="https://www.salute.gov.it/new/sites/default/files/SDO_ICD_10/ElencoSist_ICD10IM_v2025-Delta1.0-TR.xlsx">salute.gov.it</a>. Versione usata dalla ricerca: <a href="dati/icd10im-elenco.json">icd10im-elenco.json</a></p>
+<p><code>SHA-256 4ac57b09e5ecf13dc01eaf8b2e5dbb565d91ec15138cd9fa575840edf5678d5a</code></p></div><div class="fonte"><p><b>Ministero della Salute e Regione Autonoma Friuli-Venezia Giulia, Tabella di transcodifica generale ICD-9-CM/ICD-10-IM, versione 2025 (Delta 1.0 - TR). Licenza: CC BY-NC-ND 4.0</b></p>
+<p><a href="originali/TabellaTranscod_Generale_ICD9CM-ICD10IM_v2025-Delta1.0-TR.xlsx" download>File originale</a> (1,2 MB), scaricato il 24/12/2026 da <a href="https://www.salute.gov.it/new/sites/default/files/SDO_ICD_10/TabellaTranscod_Generale_ICD9CM-ICD10IM_v2025-Delta1.0-TR.xlsx">salute.gov.it</a>. Versione usata dalla ricerca: <a href="dati/icd10im-generale.json">icd10im-generale.json</a></p>
+<p><code>SHA-256 727327190dd536d999c76faad2b17261cefd7c2a759d440651a2626562fea004</code></p></div><div class="fonte"><p><b>Ministero della Salute e Regione Autonoma Friuli-Venezia Giulia, Tabella di transcodifica speciale ICD-10-IM/ICD-9-CM, versione 2025 (Delta 1.0 - TR). Licenza: CC BY-NC-ND 4.0</b></p>
+<p><a href="originali/TabellaTranscod_Speciale_ICD10IM-ICD9CM_v2025-Delta1.0-TR.xlsx" download>File originale</a> (0,9 MB), scaricato il 24/12/2026 da <a href="https://www.salute.gov.it/new/sites/default/files/SDO_ICD_10/TabellaTranscod_Speciale_ICD10IM-ICD9CM_v2025-Delta1.0-TR.xlsx">salute.gov.it</a>. Versione usata dalla ricerca: <a href="dati/icd10im-speciale.json">icd10im-speciale.json</a></p>
+<p><code>SHA-256 32b43feccd2c0671f49874be603917018a686ec6b8fc43a9c71668c5363aafab</code></p></div><div class="fonte"><p><b>Ministero della Salute, Elenco sistematico CIPI, versione 2025 (Delta 1.0 - 1° dicembre 2026). Licenza: CC BY-NC-ND 4.0</b></p>
+<p><a href="originali/ElencoSist_CIPI_v.2025-Delta1.0.xlsx" download>File originale</a> (1,4 MB), scaricato il 24/12/2026 da <a href="https://www.salute.gov.it/new/sites/default/files/SDO_ICD_10/ElencoSist_CIPI_v.2025-Delta1.0.xlsx">salute.gov.it</a>. Versione usata dalla ricerca: <a href="dati/cipi-elenco.json">cipi-elenco.json</a></p>
+<p><code>SHA-256 8ad936a23e2308fbea96956ab33d36370cb934d32fe1a29cf7afa5f4f0f95ea8</code></p></div><div class="fonte"><p><b>Ministero della Salute, Tabella di transcodifica generale da ICD-9-CM verso CIPI, versione 2025 (Delta 1.0 - 1° dicembre 2026). Licenza: CC BY-NC-ND 4.0</b></p>
+<p><a href="originali/TabellaTranscod_Generale_ICD9CM-CIPI_v.2025-Delta1.0.xlsx" download>File originale</a> (0,8 MB), scaricato il 24/12/2026 da <a href="https://www.salute.gov.it/new/sites/default/files/SDO_ICD_10/TabellaTranscod_Generale_ICD9CM-CIPI_v.2025-Delta1.0.xlsx">salute.gov.it</a>. Versione usata dalla ricerca: <a href="dati/cipi-generale.json">cipi-generale.json</a></p>
+<p><code>SHA-256 1d67ff7377397000774635f4ade34835cf76612221108015704575a1dd7a782c</code></p></div><div class="fonte"><p><b>Ministero della Salute, Tabella di transcodifica speciale da CIPI verso ICD-9-CM, versione 2025 (Delta 1.0 - 1° dicembre 2026). Licenza: CC BY-NC-ND 4.0</b></p>
+<p><a href="originali/TabellaTranscod_Speciale_CIPI-ICD9CM_v.2025-Delta1.0.xlsx" download>File originale</a> (0,5 MB), scaricato il 24/12/2026 da <a href="https://www.salute.gov.it/new/sites/default/files/SDO_ICD_10/TabellaTranscod_Speciale_CIPI-ICD9CM_v.2025-Delta1.0.xlsx">salute.gov.it</a>. Versione usata dalla ricerca: <a href="dati/cipi-speciale.json">cipi-speciale.json</a></p>
+<p><code>SHA-256 1341a4465ad79ca53be654c301219167e1061dd81fc39ffe0cc7a1432c7c7ca0</code></p></div>
+</main>
+<footer><div class="largo">Strumento non ufficiale: per codificare fanno fede le <a href="https://www.salute.gov.it/new/it/tema/assistenza-ospedaliera-sdo/documentazione-tecnica/">tabelle del Ministero della Salute</a>. Tabelle © Ministero della Salute e, per ICD-10-IM, Regione Autonoma Friuli-Venezia Giulia, licenza <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.it">CC BY-NC-ND 4.0</a>. <a href="fonti.html">Fonti e limiti</a></div></footer>
+</body>
+</html>

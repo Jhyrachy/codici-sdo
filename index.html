@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="it" data-v="708dd6a3d8">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Codici SDO</title>
+<meta name="description" content="Ricerca dei codici ICD-10-IM e CIPI a partire da ICD-9-CM per la SDO, anche per specialità. Strumento non ufficiale.">
+<link rel="stylesheet" href="stile.css?v=708dd6a3d8">
+<link rel="icon" href="icona-192.png?v=708dd6a3d8">
+<link rel="apple-touch-icon" href="icona-192.png?v=708dd6a3d8">
+<link rel="manifest" href="manifest.webmanifest?v=708dd6a3d8">
+</head>
+<body>
+<header><div class="largo"><a class="nome" href="./">Codici SDO</a><nav aria-label="Pagine"><a href="./" aria-current=page>Ricerca</a><a href="prontuario.html">Prontuario</a><a href="fonti.html">Fonti e limiti</a></nav></div></header>
+<main class="largo">
+<h1>Dal codice ICD-9-CM ai nuovi codici della SDO</h1>
+<p class="sotto">Diagnosi ICD-10-IM e procedure CIPI, versione 2025 (Delta 1.0). Valgono per i dimessi dal 1° gennaio 2027; fino al 31 dicembre 2026 si usa ICD-9-CM.</p>
+<div class="barra"><form id="modulo" role="search">
+<div class="campi"><select id="spec" aria-label="Specialità" disabled><option value="">Tutte le specialità</option><option value="uro">Urologia</option></select>
+<input id="q" type="search" aria-label="Cerca una parola o un codice" placeholder="Parola o codice" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="search" disabled></div>
+<div class="scelte"><div class="tipi" role="group" aria-label="Che cosa cercare"><button type="button" data-tipo="dx" aria-pressed="true">Diagnosi<i></i></button><button type="button" data-tipo="px" aria-pressed="false">Procedure<i></i></button></div>
+<label><input type="checkbox" id="usabili" checked>Solo codici utilizzabili</label></div>
+</form></div>
+<p id="nota"></p>
+<p id="stato" role="status">Carico le tabelle…</p>
+<section id="avvio" hidden><h2>Prova con</h2><ul class="prove" data-spec=""><li><a href="?q=colecistectomia&amp;t=px" data-q="colecistectomia" data-t="px">Colecistectomia</a></li><li><a href="?q=polmonite&amp;t=dx" data-q="polmonite" data-t="dx">Polmonite</a></li><li><a href="?q=frattura+femore&amp;t=dx" data-q="frattura femore" data-t="dx">Frattura del femore</a></li><li><a href="?q=appendicectomia&amp;t=px" data-q="appendicectomia" data-t="px">Appendicectomia</a></li><li><a href="?q=holep&amp;t=px" data-q="holep" data-t="px">HoLEP</a></li><li><a href="?q=60.29&amp;t=px" data-q="60.29" data-t="px">Vecchio codice 60.29</a></li></ul><ul class="prove" data-spec="uro" hidden><li><a href="?q=turbt&amp;t=px&amp;s=uro" data-q="turbt" data-t="px">TURBT</a></li><li><a href="?q=holep&amp;t=px&amp;s=uro" data-q="holep" data-t="px">HoLEP</a></li><li><a href="?q=pcnl&amp;t=px&amp;s=uro" data-q="pcnl" data-t="px">PCNL</a></li><li><a href="?q=jj&amp;t=px&amp;s=uro" data-q="jj" data-t="px">Doppio J</a></li><li><a href="?q=litotrissia&amp;t=px&amp;s=uro" data-q="litotrissia" data-t="px">Litotrissia</a></li><li><a href="?q=prostatectomia+radicale&amp;t=px&amp;s=uro" data-q="prostatectomia radicale" data-t="px">Prostatectomia radicale</a></li><li><a href="?q=varicocele&amp;t=dx&amp;s=uro" data-q="varicocele" data-t="dx">Varicocele</a></li><li><a href="?q=ematuria&amp;t=dx&amp;s=uro" data-q="ematuria" data-t="dx">Ematuria</a></li><li><a href="?q=calcolo+uretere&amp;t=dx&amp;s=uro" data-q="calcolo uretere" data-t="dx">Calcolo ureterale</a></li><li><a href="?q=60.29&amp;t=px&amp;s=uro" data-q="60.29" data-t="px">Vecchio codice 60.29</a></li></ul></section>
+<section id="esiti" hidden></section>
+<noscript><p class="avviso">La ricerca richiede JavaScript. Il <a href="prontuario.html">prontuario</a> si legge anche senza.</p></noscript>
+</main>
+<footer><div class="largo">Strumento non ufficiale: per codificare fanno fede le <a href="https://www.salute.gov.it/new/it/tema/assistenza-ospedaliera-sdo/documentazione-tecnica/">tabelle del Ministero della Salute</a>. Tabelle © Ministero della Salute e, per ICD-10-IM, Regione Autonoma Friuli-Venezia Giulia, licenza <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.it">CC BY-NC-ND 4.0</a>. <a href="fonti.html">Fonti e limiti</a></div></footer>
+<script src="nucleo.js?v=708dd6a3d8"></script>
+<script src="app.js?v=708dd6a3d8"></script>
+</body>
+</html>

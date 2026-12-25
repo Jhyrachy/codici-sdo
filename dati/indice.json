@@ -1,0 +1,298 @@
+{
+ "versione": {
+  "icd10im": "Delta 1.0",
+  "cipi": "Delta 1.0"
+ },
+ "tabelle": {
+  "dx": {
+   "elenco": {
+    "json": "icd10im-elenco.json",
+    "inizio": 3,
+    "col": {
+     "codice": 1,
+     "titolo": 2,
+     "tipo": 3,
+     "padre": 4,
+     "terminale": 6,
+     "daga": 7,
+     "asterisco": 8,
+     "definizioni": 9,
+     "incl": 10,
+     "escl": 11,
+     "associati": 12,
+     "note": 13,
+     "suggerimenti": 14,
+     "validita": 16
+    },
+    "originale": "ElencoSist_ICD10IM_v2025-Delta1.0-TR.xlsx",
+    "sha256": "4ac57b09e5ecf13dc01eaf8b2e5dbb565d91ec15138cd9fa575840edf5678d5a",
+    "citazione": "Ministero della Salute e Regione Autonoma Friuli-Venezia Giulia, Elenco sistematico ICD-10-IM, versione 2025 (Delta 1.0 - TR). Licenza: CC BY-NC-ND 4.0",
+    "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/deed.it"
+   },
+   "generale": {
+    "json": "icd10im-generale.json",
+    "inizio": 4,
+    "col": {
+     "vecchio": 1,
+     "titolo": 2,
+     "nuovo": 3
+    },
+    "originale": "TabellaTranscod_Generale_ICD9CM-ICD10IM_v2025-Delta1.0-TR.xlsx",
+    "sha256": "727327190dd536d999c76faad2b17261cefd7c2a759d440651a2626562fea004",
+    "citazione": "Ministero della Salute e Regione Autonoma Friuli-Venezia Giulia, Tabella di transcodifica generale ICD-9-CM/ICD-10-IM, versione 2025 (Delta 1.0 - TR). Licenza: CC BY-NC-ND 4.0",
+    "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/deed.it"
+   },
+   "speciale": {
+    "json": "icd10im-speciale.json",
+    "inizio": 3,
+    "col": {
+     "nuovo": 1,
+     "vecchio": 3
+    },
+    "originale": "TabellaTranscod_Speciale_ICD10IM-ICD9CM_v2025-Delta1.0-TR.xlsx",
+    "sha256": "32b43feccd2c0671f49874be603917018a686ec6b8fc43a9c71668c5363aafab",
+    "citazione": "Ministero della Salute e Regione Autonoma Friuli-Venezia Giulia, Tabella di transcodifica speciale ICD-10-IM/ICD-9-CM, versione 2025 (Delta 1.0 - TR). Licenza: CC BY-NC-ND 4.0",
+    "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/deed.it"
+   }
+  },
+  "px": {
+   "elenco": {
+    "json": "cipi-elenco.json",
+    "inizio": 3,
+    "col": {
+     "codice": 4,
+     "titolo": 3,
+     "tipo": 2,
+     "sezione": 1,
+     "ahrq": 5,
+     "incl": 6,
+     "escl": 7,
+     "note": 8,
+     "validita": 9
+    },
+    "originale": "ElencoSist_CIPI_v.2025-Delta1.0.xlsx",
+    "sha256": "8ad936a23e2308fbea96956ab33d36370cb934d32fe1a29cf7afa5f4f0f95ea8",
+    "citazione": "Ministero della Salute, Elenco sistematico CIPI, versione 2025 (Delta 1.0 - 1° dicembre 2026). Licenza: CC BY-NC-ND 4.0",
+    "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/deed.it"
+   },
+   "generale": {
+    "json": "cipi-generale.json",
+    "inizio": 3,
+    "col": {
+     "vecchio": 2,
+     "titolo": 1,
+     "nuovo": 3
+    },
+    "originale": "TabellaTranscod_Generale_ICD9CM-CIPI_v.2025-Delta1.0.xlsx",
+    "sha256": "1d67ff7377397000774635f4ade34835cf76612221108015704575a1dd7a782c",
+    "citazione": "Ministero della Salute, Tabella di transcodifica generale da ICD-9-CM verso CIPI, versione 2025 (Delta 1.0 - 1° dicembre 2026). Licenza: CC BY-NC-ND 4.0",
+    "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/deed.it"
+   },
+   "speciale": {
+    "json": "cipi-speciale.json",
+    "inizio": 3,
+    "col": {
+     "nuovo": 1,
+     "vecchio": 2
+    },
+    "originale": "TabellaTranscod_Speciale_CIPI-ICD9CM_v.2025-Delta1.0.xlsx",
+    "sha256": "1341a4465ad79ca53be654c301219167e1061dd81fc39ffe0cc7a1432c7c7ca0",
+    "citazione": "Ministero della Salute, Tabella di transcodifica speciale da CIPI verso ICD-9-CM, versione 2025 (Delta 1.0 - 1° dicembre 2026). Licenza: CC BY-NC-ND 4.0",
+    "licenza": "https://creativecommons.org/licenses/by-nc-nd/4.0/deed.it"
+   }
+  }
+ },
+ "specialita": {
+  "uro": {
+   "nome": "Urologia",
+   "nota": "",
+   "filtro": {
+    "dx": [
+     "N1",
+     "N2",
+     "N3",
+     "N4",
+     "N50",
+     "N51",
+     "N99",
+     "C60",
+     "C61",
+     "C62",
+     "C63",
+     "C64",
+     "C65",
+     "C66",
+     "C67",
+     "C68",
+     "C77",
+     "C78",
+     "C79",
+     "D07.4",
+     "D07.5",
+     "D07.6",
+     "D09.0",
+     "D09.1",
+     "D29",
+     "D30",
+     "D40",
+     "D41",
+     "R30",
+     "R31",
+     "R32",
+     "R33",
+     "R34",
+     "R35",
+     "R36",
+     "R39",
+     "R82",
+     "I86.1",
+     "A40",
+     "A41",
+     "A49",
+     "R65",
+     "R79.8",
+     "K66.2",
+     "Q53",
+     "Q54",
+     "Q55",
+     "Q60",
+     "Q61",
+     "Q62",
+     "Q63",
+     "Q64",
+     "T19",
+     "T81",
+     "T83",
+     "Z08",
+     "Z09",
+     "Z43.5",
+     "Z43.6",
+     "Z46.6",
+     "Z85.4",
+     "Z85.5",
+     "Z90.5",
+     "Z90.6",
+     "Z90.7",
+     "Z93.5",
+     "Z93.6",
+     "Z96.0"
+    ],
+    "px": [
+     "00.E6",
+     "00.R",
+     "40",
+     "54.21",
+     "55",
+     "56",
+     "57",
+     "58",
+     "59",
+     "60",
+     "61",
+     "62",
+     "63",
+     "64",
+     "87.7",
+     "88.7",
+     "96.4",
+     "98.5"
+    ]
+   },
+   "sigle": {
+    "turbt": [
+     "57.49"
+    ],
+    "turb": [
+     "57.49"
+    ],
+    "turv": [
+     "57.49"
+    ],
+    "re-turb": [
+     "57.49.2"
+    ],
+    "returb": [
+     "57.49.2"
+    ],
+    "urs": [
+     "56.0",
+     "59.95"
+    ],
+    "rirs": [
+     "56.0",
+     "59.95"
+    ],
+    "pcnl": [
+     "55.04"
+    ],
+    "ecirs": [
+     "55.04",
+     "56.0"
+    ],
+    "eswl": [
+     "59.96",
+     "98.51"
+    ],
+    "jj": [
+     "59.82",
+     "=59.A2.30",
+     "=59.8",
+     "=97.62"
+    ],
+    "rarp": [
+     "60.5",
+     "00.R0"
+    ],
+    "nefrostomia": [
+     "55.03",
+     "55.02"
+    ],
+    "ipb": [
+     "N40",
+     "600"
+    ],
+    "ivu": [
+     "N39.0",
+     "599.0"
+    ],
+    "ipp": [
+     "N48.6",
+     "607.85"
+    ],
+    "irc": [
+     "N18",
+     "585"
+    ],
+    "ira": [
+     "N17",
+     "584"
+    ],
+    "psa": [
+     "R79.8",
+     "790.93"
+    ]
+   }
+  }
+ },
+ "approcci": {
+  "A": "artroscopico",
+  "B": "endovascolare percutaneo",
+  "C": "a cielo aperto",
+  "D": "combinato endovascolare + aperto",
+  "E": "combinato video-assistito + endoscopico",
+  "F": "combinato endoscopico + aperto",
+  "G": "combinato endoscopico + percutaneo",
+  "H": "combinato n.a.s.",
+  "K": "ab-externo (radiochirurgia)",
+  "L": "laboratorio (FA-RE)",
+  "M": "altra mininvasiva video-assistita",
+  "N": "endoscopico da orifizio naturale/stomia",
+  "P": "percutaneo",
+  "R": "riabilitazione (FA-RE)",
+  "S": "laparoscopico/toracoscopico",
+  "T": "foro di trapano",
+  "V": "visita/valutazione (FA-RE)",
+  "W": "robot-assistito",
+  "Y": "neuro-endoscopico"
+ }
+}
